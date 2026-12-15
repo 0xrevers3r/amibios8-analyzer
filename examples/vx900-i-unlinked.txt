@@ -1,0 +1,229 @@
+$MPT at SLAB expanded offset 0304ea, base 02feea, root rel 195c
+strings: 1421  definitions: 340  reachable options: 115  unlinked: 225
+
+Unlinked options (defined in firmware, absent from setup): 225
+  rel 063a  token c2b8  flags 91  ECLK Frequency in MHz (Dec)  range: 0..99  cmos 57 bit 0 w 12  optimal 30 failsafe 30
+  rel 0694  token 1088  flags a1  Specific Key Enter  cmos 11 bit 0 w 1  optimal 0 failsafe 0
+  rel 069e  token 8298  flags c0  Ratio CMOS Setting  cmos 53 bit 0 w 8  optimal 255 failsafe 255
+  rel 06c3  token 52f8  flags 91  SB Group Select  cmos 5f bit 0 w 5  optimal 0 failsafe 0
+  rel 06d1  token 5320  flags 01  CPU PLL Over Clock  choices: NO OC | 1% | 2% | 3% | 4% | 5% | 6% | 7% | 8% | 9% | 10% | 11% | 12% | 13% | 14% | 15% | 16% | 17% | 18% | 19% | 20% | -1% | -2% | -3% | -4% | -5%  cmos 64 bit 0 w 5  optimal 0 (NO OC) failsafe 0 (NO OC)
+  rel 070d  token 5328  flags 01  PCIE PLL Over Clock  choices: NO OC | 1% | 2% | 3% | 4% | 5% | 6% | 7% | 8% | 9% | 10% | 11% | 12% | 13% | 14% | 15% | 16% | 17% | 18% | 19% | 20%  cmos 65 bit 0 w 5  optimal 0 (NO OC) failsafe 0 (NO OC)
+  rel 0793  token 4370  flags c1  4th Boot Device  cmos 6e bit 0 w 4  optimal 3 failsafe 3
+  rel 079e  token 4374  flags c1  5th Boot Device  cmos 6e bit 4 w 4  optimal 4 failsafe 4
+  rel 07a9  token 4378  flags c1  6th Boot Device  cmos 6f bit 0 w 4  optimal 5 failsafe 5
+  rel 07b4  token 437c  flags c1  7th Boot Device  cmos 6f bit 4 w 4  optimal 6 failsafe 6
+  rel 07bf  token 4390  flags c1  8th Boot Device  cmos 72 bit 0 w 4  optimal 7 failsafe 7
+  rel 07ca  token 4394  flags c1  9th Boot Device  cmos 72 bit 4 w 4  optimal 8 failsafe 8
+  rel 07d5  token 4398  flags c1  10th Boot Device  cmos 73 bit 0 w 4  optimal 9 failsafe 9
+  rel 07e0  token 439c  flags c1  11th Boot Device  cmos 73 bit 4 w 4  optimal 10 failsafe 10
+  rel 07eb  token 43a0  flags c1  12th Boot Device  cmos 74 bit 0 w 4  optimal 11 failsafe 11
+  rel 08a6  token 46c8  flags 11  Select Display Device 1  choices: CRT1 | LCD1 | TV | HDTV | DVI2 | DVI1 | (empty) | CRT2 | LCD2 | HDMI | (empty) | (empty) | (empty) | HDMI2 | DP2 | DP  cmos d9 bit 0 w 4  optimal 0 (CRT1) failsafe 0 (CRT1)
+  rel 08d1  token 46cc  flags 11  Select Display Device 2  choices: CRT1 | LCD1 | TV | HDTV | DVI2 | DVI1 | (empty) | CRT2 | LCD2 | HDMI | (empty) | (empty) | (empty) | HDMI2 | DP2 | DP  cmos d9 bit 4 w 4  optimal 0 (CRT1) failsafe 0 (CRT1)
+  rel 08fc  token 46d0  flags 01  Panel Type  range: 0..15  cmos da bit 0 w 4  optimal 2 failsafe 2
+  rel 0907  token 46d4  flags 01  Panel Type 2  range: 0..15  cmos da bit 4 w 4  optimal 2 failsafe 2
+  rel 0912  token 46d8  flags 01  TV H/W Layout  choices: Default | COMPOSITE+S-Video | S-Video + S-Video | COMP.+R/G/B | COMP.+Y/Cb/Cr | COMP.+SDTV-R,G,B | COMP.SDTV-Y,Pb,Pr | COMPOSITE | S-Video | R,G,B | Y,Cb,Cr | SDTV-R,G,B | SDTV-Y,Pb,Pr | S-Video+R,G,B | S-Video+Y,Cb,Cr  cmos db bit 0 w 4  optimal 0 (Default) failsafe 0 (Default)
+  rel 0938  token 46dc  flags 01  LCD Back Light control  choices: Level 0 | Level 1 | Level 2 | Level 3 | Level 4 | Level 5 | Level 6 | Level 7 | Level 8  cmos db bit 4 w 4  optimal 5 (Level 5) failsafe 5 (Level 5)
+  rel 0952  token 4408  flags 91  NB Group Select  cmos 81 bit 0 w 4  optimal 0 failsafe 0
+  rel 0960  token 4430  flags 11  Manual Throttle Ratio  choices: (empty) | 0%-6.25% | 6.25%-12.5% | 18.75%-25% | 31.25%-37.5% | 37.5%-43.75% | 43.75%-50% | 50%-56.25% | 56.25%-62.5% | 62.5%-68.75% | 68.75%-75% | 75%-87.5% | 75%-81.25% | 81.25%-87.5% | 87.5%-93.75% | 93.75%-100%  cmos 86 bit 0 w 4  optimal 7 (50%-56.25%) failsafe 7 (50%-56.25%)
+  rel 098b  token 4434  flags 43  THRM throttle Ratio  cmos 86 bit 4 w 4  optimal 7 failsafe 7
+  rel 0994  token 4438  flags 11  Standby Time Out  choices: Disabled | 1Min | 2Min | 4Min | 8Min | 10Min | 20Min | 30Min | 40Min | 50Min | 60Min  cmos 87 bit 0 w 4  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 09b5  token 443c  flags 11  Suspend Time Out  choices: Disabled | 1Min | 2Min | 4Min | 8Min | 10Min | 20Min | 30Min | 40Min | 50Min | 60Min  cmos 87 bit 4 w 4  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 09d6  token 4440  flags 11  Hard Disk Time Out (Minute)  choices: Disabled | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15  cmos 88 bit 0 w 4  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 0a29  token 330d  flags 81  PCI Latency Timer  choices: 32 | 64 | 96 | 128 | 160 | 192 | 224 | 248  cmos 61 bit 5 w 3  optimal 1 (64) failsafe 1 (64)
+  rel 0a43  token 331d  flags 81  OffBoard PCI/ISA IDE Card  choices: Auto | PCI Slot1 | PCI Slot2 | PCI Slot3 | PCI Slot4 | PCI Slot5 | PCI Slot6  cmos 63 bit 5 w 3  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0a5b  token 3325  flags 91  OffBoard PCI IDE Primary IRQ  choices: Disabled | INTA | INTB | INTC | INTD | (empty) | (empty) | Hardwired  cmos 64 bit 5 w 3  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 0a78  token 332d  flags 91  OffBoard PCI IDE Secondary  choices: Disabled | INTA | INTB | INTC | INTD | (empty) | (empty) | Hardwired  cmos 65 bit 5 w 3  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 0a95  token 3335  flags 91  Reserved Memory Address  choices: C0000 | C4000 | C8000 | CC000 | D0000 | D4000 | D8000 | DC000  cmos 66 bit 5 w 3  optimal 2 (C8000) failsafe 2 (C8000)
+  rel 0ab2  token 333d  flags 81  HotPlug Reserve I/O Port Size  choices: Auto | 4k | 8k | 12k | 16k | 20k | 24k | 28k  cmos 67 bit 5 w 3  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0acc  token 3345  flags 81  HotPlug Reserve Memory Size  choices: Auto | 8M | 16M | 32M | 64M | 128M | 256M | 512M  cmos 68 bit 5 w 3  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0ae6  token 3355  flags 81  HotPlug Reserve PFMemory Size  choices: Auto | 32M | 64M | 128M | 256M | 512M | 1024M | 2048M  cmos 6a bit 5 w 3  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0bfd  token 34c0  flags c1  Stroke Keys Selected  cmos 98 bit 0 w 3  optimal 2 failsafe 2
+  rel 0c2c  token 34eb  flags 01  DDR2 Memory Chip ODT [DDR2/DDR3]  choices: Auto | Disabled | 75 ohm/60 ohm | 150 ohm/120 ohm | 50 ohm/40 ohm | NA/20 ohm | NA/30 ohm  cmos 9d bit 3 w 3  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0c42  token 34f0  flags 01  BA0 SEL  choices: A11 | A13 | A15 | A17 | A19  cmos 9e bit 0 w 3  optimal 1 (A13) failsafe 1 (A13)
+  rel 0c54  token 34f3  flags 01  BA1 SEL  choices: A12 | A14 | A16 | A18 | A20  cmos 9e bit 3 w 3  optimal 1 (A14) failsafe 1 (A14)
+  rel 0c6f  token 36e0  flags 01  TV Type  choices: NTSC | PAL/PAL B/PAL G/PAL H | PAL M | PAL N | PAL Nc | PAL I | PAL D | NTSC Japan  cmos dc bit 0 w 3  optimal 0 (NTSC) failsafe 0 (NTSC)
+  rel 0c87  token 36e3  flags 01  TV Output Connector  choices: CVBS (Composite) | S-Video 0 (Y/C) | R/G/B | Cr/Y/Cb | SDTV-R/G/B | SDTV-Pr/Y/Pb | S-Video 1 (Y/C)  cmos dc bit 3 w 3  optimal 0 (CVBS (Composite)) failsafe 0 (CVBS (Composite))
+  rel 0c9d  token 36e8  flags 01  HDTV Type  choices: (empty) | (empty) | (empty) | (empty) | HDTV 720P | HDTV 1080I | HDTV 1080P  cmos dd bit 0 w 3  optimal 4 (HDTV 720P) failsafe 4 (HDTV 720P)
+  rel 0cb3  token 3510  flags 81  VIA Processor C State  cmos a2 bit 0 w 3  optimal 0 failsafe 0
+  rel 0cbc  token 3518  flags 43  Thermal Active Temperature  cmos a3 bit 0 w 3  optimal 5 failsafe 5
+  rel 0cc5  token 351b  flags 82  Maximum Payload Size  choices: Auto | 128 Bytes | 256 Bytes | 512 Bytes | 1024 Bytes | 2048 Bytes | 4096 Bytes | MAX SUPPORTED  cmos a3 bit 3 w 3  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0cdf  token 3520  flags 82  Maximum Read Request Size  choices: Auto | 128 Bytes | 256 Bytes | 512 Bytes | 1024 Bytes | 2048 Bytes | 4096 Bytes | MAX SUPPORTED  cmos a4 bit 0 w 3  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0cf9  token 3523  flags c1  Emulation Type  cmos a4 bit 3 w 3  optimal 0 failsafe 0
+  rel 0d04  token 3528  flags c1  Emulation Type  cmos a5 bit 0 w 3  optimal 0 failsafe 0
+  rel 0d0f  token 352b  flags c1  Emulation Type  cmos a5 bit 3 w 3  optimal 0 failsafe 0
+  rel 0d1a  token 3530  flags c1  Emulation Type  cmos a6 bit 0 w 3  optimal 0 failsafe 0
+  rel 0d25  token 3533  flags c1  Emulation Type  cmos a6 bit 3 w 3  optimal 0 failsafe 0
+  rel 0d30  token 3538  flags c1  Emulation Type  cmos a7 bit 0 w 3  optimal 0 failsafe 0
+  rel 0d3b  token 353b  flags c1  Emulation Type  cmos a7 bit 3 w 3  optimal 0 failsafe 0
+  rel 0d46  token 3540  flags c1  Emulation Type  cmos a8 bit 0 w 3  optimal 0 failsafe 0
+  rel 0d51  token 3543  flags c1  Emulation Type  cmos a8 bit 3 w 3  optimal 0 failsafe 0
+  rel 0d5c  token 3548  flags c1  Emulation Type  cmos a9 bit 0 w 3  optimal 0 failsafe 0
+  rel 0d67  token 354b  flags c1  Emulation Type  cmos a9 bit 3 w 3  optimal 0 failsafe 0
+  rel 0d72  token 3550  flags c1  Emulation Type  cmos aa bit 0 w 3  optimal 0 failsafe 0
+  rel 0d7d  token 3553  flags c1  Emulation Type  cmos aa bit 3 w 3  optimal 0 failsafe 0
+  rel 0d88  token 3558  flags c1  Emulation Type  cmos ab bit 0 w 3  optimal 0 failsafe 0
+  rel 0d93  token 355b  flags c1  Emulation Type  cmos ab bit 3 w 3  optimal 0 failsafe 0
+  rel 0d9e  token 3560  flags c1  Emulation Type  cmos ac bit 0 w 3  optimal 0 failsafe 0
+  rel 0dd5  token 24a6  flags 81  Reserved Memory Size  choices: Disabled | 16k | 32K Clock | 64k  cmos 94 bit 6 w 2  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 0de7  token 24ae  flags 81  PS/2 Mouse Support  choices: Disabled | Enabled | Auto  cmos 95 bit 6 w 2  optimal 2 (Auto) failsafe 2 (Auto)
+  rel 0df7  token 24b6  flags c0  User Access Level  cmos 96 bit 6 w 2  optimal 1 failsafe 1
+  rel 0e38  token 24e6  flags 01  DDR3 Dynamic ODT  choices: Auto | Disabled | RZQ/4 | RZQ/2  cmos 9c bit 6 w 2  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0e48  token 24ee  flags 01  BA2 SEL  choices: A14 | A15 | A18 | A19  cmos 9d bit 6 w 2  optimal 1 (A15) failsafe 1 (A15)
+  rel 0e58  token 24f6  flags 01  VR Interleave Address Bit 0  choices: A15 | A17 | A19 | A21  cmos 9e bit 6 w 2  optimal 1 (A17) failsafe 1 (A17)
+  rel 0e68  token 24fe  flags 01  VR Interleave Address Bit 1  choices: A14 | A16 | A18 | A20  cmos 9f bit 6 w 2  optimal 1 (A16) failsafe 1 (A16)
+  rel 0e78  token 2506  flags 01  Internal VGA DVO Support  choices: Disabled | DVOx8 Support | DVOx16 Support  cmos a0 bit 6 w 2  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 0e94  token 2516  flags 11  Display Clock SSC  choices: Mode 0 | Mode 1 | Mode 2 | Mode 3  cmos a2 bit 6 w 2  optimal 1 (Mode 1) failsafe 1 (Mode 1)
+  rel 0ea7  token 251e  flags 01  VX900 NB S/P/E Value  cmos a3 bit 6 w 2  optimal 3 failsafe 3
+  rel 0eae  token 2572  flags 81  Debug Group Select  cmos ae bit 2 w 2  optimal 0 failsafe 0
+  rel 0eb7  token 2574  flags 11  GFX Group Select  cmos ae bit 4 w 2  optimal 0 failsafe 0
+  rel 0ed3  token 2588  flags 81  * SMBus Clock Switch  choices: 32K RTC Clock | 32K Clock | 128K Clock  cmos b1 bit 0 w 2  optimal 2 (128K Clock) failsafe 2 (128K Clock)
+  rel 0ee3  token 258a  flags 01  VX900 SB S/P/E Value  cmos b1 bit 2 w 2  optimal 3 failsafe 3
+  rel 0eea  token 25a2  flags 91  ACPI Version Features  choices: ACPI v1.0 | ACPI v2.0 | ACPI v3.0  cmos b4 bit 2 w 2  optimal 2 (ACPI v3.0) failsafe 2 (ACPI v3.0)
+  rel 0f12  token 25a6  flags 11  Soft-off by PWR-BTTN  choices: Instant Off | Standby | Delay 4 Sec  cmos b4 bit 6 w 2  optimal 0 (Instant Off) failsafe 0 (Instant Off)
+  rel 0f23  token 25a8  flags 11  PWRON After PWR-Fail  choices: Power-Off | Power On | Former-Sts | (empty)  cmos b5 bit 0 w 2  optimal 1 (Power On) failsafe 1 (Power On)
+  rel 0f36  token 25aa  flags 11  Green PC Monitor Power State  choices: Standby | Delay 4 Sec | Off  cmos b5 bit 2 w 2  optimal 1 (Delay 4 Sec) failsafe 1 (Delay 4 Sec)
+  rel 0f47  token 25ac  flags 11  Video Power Down Mode  choices: Disabled | Standby | Delay 4 Sec  cmos b5 bit 4 w 2  optimal 2 (Delay 4 Sec) failsafe 2 (Delay 4 Sec)
+  rel 0f58  token 25ae  flags 11  Hard Disk Power Down Mode  choices: Disabled | Standby | Delay 4 Sec  cmos b5 bit 6 w 2  optimal 2 (Delay 4 Sec) failsafe 2 (Delay 4 Sec)
+  rel 0f82  token 25b4  flags 82  Relaxed Ordering  choices: Auto | Disabled | Enabled  cmos b6 bit 4 w 2  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0f92  token 25b6  flags 82  Extended Tag Field  choices: Auto | Disabled | Enabled  cmos b6 bit 6 w 2  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0fa2  token 25b8  flags 82  No Snoop  choices: Auto | Disabled | Enabled  cmos b7 bit 0 w 2  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0fb2  token 25ba  flags 82  Extended Synch  choices: Auto | Disabled | Enabled  cmos b7 bit 2 w 2  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 0fe7  token 25c2  flags 91  USB Mass Storage Reset Delay  choices: 10 Sec | 20 Sec | 30 Sec | 40 Sec  cmos b8 bit 2 w 2  optimal 1 (20 Sec) failsafe 1 (20 Sec)
+  rel 0ffc  token 1800  flags 81  Display Mode  choices: Graphics | Text  cmos 100 bit 0 w 1
+  rel 104c  token 1297  flags 81  Clear NVRAM  choices: No | Yes  cmos 52 bit 7 w 1  optimal 0 (No) failsafe 0 (No)
+  rel 105a  token 12cf  flags 81  Plug & Play O/S  choices: No | Yes  cmos 59 bit 7 w 1  optimal 0 (No) failsafe 0 (No)
+  rel 1068  token 12d7  flags 81  Allocate IRQ to PCI VGA  choices: Yes | No  cmos 5a bit 7 w 1  optimal 0 (Yes) failsafe 0 (Yes)
+  rel 1076  token 1467  flags 81  Palette Snooping  choices: Disabled | Enabled  cmos 8c bit 7 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 1084  token 1567  flags 81  IDE BusMaster  choices: Disabled | Enabled  cmos ac bit 7 w 1  optimal 1 (Enabled) failsafe 0 (Disabled)
+  rel 1092  token 15c4  flags 81  IRQ3  choices: Available | Reserved  cmos b8 bit 4 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 10a0  token 15c5  flags 81  IRQ4  choices: Available | Reserved  cmos b8 bit 5 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 10ae  token 15c6  flags 81  IRQ5  choices: Available | Reserved  cmos b8 bit 6 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 10bc  token 15c7  flags 81  IRQ7  choices: Available | Reserved  cmos b8 bit 7 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 10ca  token 15c8  flags 81  IRQ9  choices: Available | Reserved  cmos b9 bit 0 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 10d8  token 15c9  flags 81  IRQ10  choices: Available | Reserved  cmos b9 bit 1 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 10e6  token 15ca  flags 81  IRQ11  choices: Available | Reserved  cmos b9 bit 2 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 10f4  token 15cb  flags 81  IRQ14  choices: Available | Reserved  cmos b9 bit 3 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 1102  token 15cc  flags 81  IRQ15  choices: Available | Reserved  cmos b9 bit 4 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 1110  token 15cd  flags 81  DMA Channel 0  choices: Available | Reserved  cmos b9 bit 5 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 111e  token 15ce  flags 81  DMA Channel 1  choices: Available | Reserved  cmos b9 bit 6 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 112c  token 15cf  flags 81  DMA Channel 3  choices: Available | Reserved  cmos b9 bit 7 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 113a  token 15d0  flags 81  DMA Channel 5  choices: Available | Reserved  cmos ba bit 0 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 1148  token 15d1  flags 81  DMA Channel 6  choices: Available | Reserved  cmos ba bit 1 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 1156  token 15d2  flags 81  DMA Channel 7  choices: Available | Reserved  cmos ba bit 2 w 1  optimal 0 (Available) failsafe 0 (Available)
+  rel 1172  token 15d4  flags 92  Quiet Boot  choices: Disabled | Enabled  cmos ba bit 4 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 1183  token 15d5  flags 81  AddOn ROM Display Mode  choices: Force BIOS | Keep Current  cmos ba bit 5 w 1  optimal 0 (Force BIOS) failsafe 0 (Force BIOS)
+  rel 119f  token 15d7  flags 81  Wait For 'F1' If Error  choices: Disabled | Enabled  cmos ba bit 7 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 11ad  token 15d8  flags 81  Hit 'DEL' Message Display  choices: Disabled | Enabled  cmos bb bit 0 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 11c6  token 15da  flags 81  Boot Sector Virus Protection  choices: Disabled | Enabled  cmos bb bit 2 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 11d4  token 15db  flags 81  Interrupt 19 Capture  choices: Disabled | Enabled  cmos bb bit 3 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1205  token 15df  flags 81  H/W Health Function  choices: Disabled | Enabled  cmos bb bit 7 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1213  token 15e0  flags c1  CMPXCHG8B instruction support  cmos bc bit 0 w 1  optimal 1 failsafe 1
+  rel 121e  token 15e1  flags 81  Enable MSR 3A[2][0]  choices: Disabled | Enabled  cmos bc bit 1 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 122c  token 15e2  flags 01  Enhanced C-state  choices: Disabled | Enabled  cmos bc bit 2 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 1238  token 15e5  flags 01  Dual monitor Support  choices: Disabled | Enabled  cmos bc bit 5 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 1244  token 15e6  flags 01  Output Impedance Control  choices: Normal | Weak  cmos bc bit 6 w 1  optimal 0 (Normal) failsafe 0 (Normal)
+  rel 1250  token 15e7  flags 01  Virtual Rank Interleave  choices: Auto | Disabled  cmos bc bit 7 w 1  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 125c  token 15e8  flags 01  BA Scramble  choices: Enabled | Disabled  cmos bd bit 0 w 1  optimal 0 (Enabled) failsafe 0 (Enabled)
+  rel 1268  token 15e9  flags 01  RDRDY  choices: Slowest | Default  cmos bd bit 1 w 1  optimal 1 (Default) failsafe 1 (Default)
+  rel 1274  token 15ea  flags 01  Conversion Circuit  choices: Auto | Async  cmos bd bit 2 w 1  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 1280  token 15eb  flags 01  DRAM 32-Bit data width  choices: Disabled | Enabled  cmos bd bit 3 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 128c  token 15ec  flags 01  DramInitMethod  choices: Auto | Force_SW  cmos bd bit 4 w 1  optimal 1 (Force_SW) failsafe 1 (Force_SW)
+  rel 1298  token 15ed  flags 01  Dram Self Refresh  choices: Disabled | Enabled  cmos bd bit 5 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 12a4  token 15ee  flags 01  Dynamic CKE  choices: Disabled | Enabled  cmos bd bit 6 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 12b0  token 15ef  flags 01  Memory Remap Control  choices: Disabled | Enabled  cmos bd bit 7 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 12bc  token 15f0  flags 01  CPU Direct Access Frame Buffer  choices: Disabled | Enabled  cmos be bit 0 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 12c8  token 15f1  flags 01  Hide D1F1  choices: Disabled | Enabled  cmos be bit 1 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 12d4  token 16e7  flags 01  Select Display Device Control  choices: Auto | Manual  cmos dc bit 7 w 1  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 12e0  token 16eb  flags 01  HDTV Connector  choices: R/G/B | Pr/Y/Pb  cmos dd bit 3 w 1  optimal 0 (R/G/B) failsafe 0 (R/G/B)
+  rel 12ec  token 15f2  flags 01  Engine Clock Control  choices: Disabled | Enabled  cmos be bit 2 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 12f8  token 15f3  flags 01  SSC On/Off  choices: Disabled | Enabled  cmos be bit 3 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 1304  token 15f4  flags 11  SSC Path Selection  choices: Internal | External  cmos be bit 4 w 1  optimal 1 (External) failsafe 1 (External)
+  rel 1313  token 15f5  flags 11  SSC Original/FIFO Mode  choices: Original Mode | FIFO Mode  cmos be bit 5 w 1  optimal 0 (Original Mode) failsafe 0 (Original Mode)
+  rel 1322  token 15f7  flags 01  Reset PCIE When Link Fail  choices: Disabled | Enabled  cmos be bit 7 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 132e  token 15f8  flags 11  Reset PE0 When Link Fail  choices: Disabled | Enabled  cmos bf bit 0 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 133d  token 15f9  flags 11  Reset PE1 When Link Fail  choices: Disabled | Enabled  cmos bf bit 1 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 134c  token 15fa  flags 11  Reset PE2 When Link Fail  choices: Disabled | Enabled  cmos bf bit 2 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 135b  token 15fb  flags 11  Reset PE3 When Link Fail  choices: Disabled | Enabled  cmos bf bit 3 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 136a  token 15fd  flags 11  PCIE Target Link Speed  choices: Auto | Force Gen1  cmos bf bit 5 w 1  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 1379  token 15fe  flags 01  PCIE Root Port  choices: Disabled | Enabled  cmos bf bit 6 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1385  token 15ff  flags 11  PCIE PE0 Control  choices: Disabled | Enabled  cmos bf bit 7 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1394  token 1601  flags 11  PCIE PE1 Control  choices: Disabled | Enabled  cmos c0 bit 1 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 13a3  token 1602  flags 11  PCIE PE2 Control  choices: Disabled | Enabled  cmos c0 bit 2 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 13bb  token 1606  flags 01  VX900 Model Selection  cmos c0 bit 6 w 1  optimal 1 failsafe 1
+  rel 13c2  token 160a  flags 81  NB Dynamic Clock Stop Control  choices: Auto | Manual  cmos c1 bit 2 w 1  optimal 0 (Auto) failsafe 0 (Auto)
+  rel 13d0  token 160b  flags 91  STPGNT Cycle Handling in MSGC  choices: Disabled | Enabled  cmos c1 bit 3 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 13e1  token 160c  flags 91  ECLK_PE3-PE0 in MSGC for RP0-3  choices: Disabled | Enabled  cmos c1 bit 4 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 13f2  token 160d  flags 91  GCLK_PE3-PE0 in MSGC for RP0-3  choices: Disabled | Enabled  cmos c1 bit 5 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1403  token 160e  flags 91  RP0-RP3 Link PMU  choices: Disabled | Enabled  cmos c1 bit 6 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1414  token 160f  flags 91  RP0-RP3 Physical Layer  choices: Disabled | Enabled  cmos c1 bit 7 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1425  token 1610  flags 91  RP0-RP3 Transaction Layer  choices: Disabled | Enabled  cmos c2 bit 0 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1436  token 1611  flags 91  RP0-RP3 Data Link Layer  choices: Disabled | Enabled  cmos c2 bit 1 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1447  token 1612  flags 91  CFGCLK at PXPTRF  choices: Disabled | Enabled  cmos c2 bit 2 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1458  token 1613  flags 91  APICCLK at PXPTRF  choices: Disabled | Enabled  cmos c2 bit 3 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1469  token 1614  flags 91  ECLK of Dns RP0-RP3 at PXPTRF  choices: Disabled | Enabled  cmos c2 bit 4 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 147a  token 1615  flags 91  ECLK of Ups RP0-RP3 at PXPTRF  choices: Disabled | Enabled  cmos c2 bit 5 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 148b  token 1616  flags 91  GCLK at PXPTRF  choices: Disabled | Enabled  cmos c2 bit 6 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 149c  token 1617  flags 91  APBCLK at PXPTRF  choices: Disabled | Enabled  cmos c2 bit 7 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 14ad  token 1618  flags 91  HCLK at PXPTRF  choices: Disabled | Enabled  cmos c3 bit 0 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 14be  token 1619  flags 91  Dynamic Clock for Data Path  choices: Disabled | Enabled  cmos c3 bit 1 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 14cf  token 161a  flags 91  Dynamic Clock for V4IF  choices: Disabled | Enabled  cmos c3 bit 2 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 14e0  token 161b  flags 91  Dynamic Clock for DCLK at VDIF  choices: Disabled | Enabled  cmos c3 bit 3 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 14f1  token 161c  flags 91  Dynamic Clock for GMINT  choices: Disabled | Enabled  cmos c3 bit 4 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1502  token 161d  flags 91  Dynamic Clock for DRAMC  choices: Disabled | Enabled  cmos c3 bit 5 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1513  token 161e  flags 91  Dynamic Clock for APICX  choices: Disabled | Enabled  cmos c3 bit 6 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1532  token 1625  flags 81  * PCI Lan S5 Wakeup  choices: Disabled | Enabled  cmos c4 bit 5 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 1540  token 1632  flags 81  C4P Control  cmos c6 bit 2 w 1  optimal 0 failsafe 0
+  rel 1549  token 1637  flags 01  Mobile Center  cmos c6 bit 7 w 1  optimal 0 failsafe 0
+  rel 1550  token 163b  flags 01  APIC Cycle Control  choices: PCI | CCA  cmos c7 bit 3 w 1  optimal 1 (CCA) failsafe 1 (CCA)
+  rel 155c  token 163c  flags 01  PCICFG Cycle Control  choices: Not Block | Block  cmos c7 bit 4 w 1  optimal 1 (Block) failsafe 1 (Block)
+  rel 1574  token 1640  flags 11  Channel Operating Mode  choices: Compibility | Native PCI  cmos c8 bit 0 w 1  optimal 1 (Native PCI) failsafe 1 (Native PCI)
+  rel 1583  token 1641  flags 11  RAID BIOS Execute  choices: Disabled | Enabled  cmos c8 bit 1 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1592  token 1647  flags 01  * ISA Master Support  choices: Support | Not Support  cmos c8 bit 7 w 1  optimal 1 (Not Support) failsafe 1 (Not Support)
+  rel 15aa  token 1649  flags 81  Enhance SATA Power Management  choices: Disabled | Enable  cmos c9 bit 1 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 15b8  token 164a  flags 81  Support PMP during BIOS POST  choices: Disabled | Enable  cmos c9 bit 2 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 15c6  token 164b  flags c3  VIA SATA Driver Cap Port0  cmos c9 bit 3 w 1  optimal 0 failsafe 0
+  rel 15d1  token 164c  flags c3  VIA SATA Driver Cap Port1  cmos c9 bit 4 w 1  optimal 0 failsafe 0
+  rel 15dc  token 164d  flags c3  HIPM Function Port0  cmos c9 bit 5 w 1  optimal 0 failsafe 0
+  rel 15e7  token 164e  flags c3  HIPM Function Port1  cmos c9 bit 6 w 1  optimal 0 failsafe 0
+  rel 15f2  token 164f  flags 81  * SATA Gen2 Support  choices: Disabled | Enable  cmos c9 bit 7 w 1  optimal 1 (Enable) failsafe 1 (Enable)
+  rel 1600  token 1650  flags 91  * HDAC FIFO 256B support  choices: Enable | Disabled  cmos ca bit 0 w 1  optimal 0 (Enable) failsafe 0 (Enable)
+  rel 1611  token 1652  flags 81  * SDIO Host Controller  choices: Disabled | Enable  cmos ca bit 2 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 162b  token 1657  flags 81  * WATCHDOG Timer Enable  cmos ca bit 7 w 1  optimal 0 failsafe 0
+  rel 1634  token 165a  flags 81  * Keyboard/Mouse Wakeup Control  choices: Disabled | Enabled  cmos cb bit 2 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1642  token 165b  flags 81  * SMBus Device Switch  choices: New SMBus Device | Old SMBus Device  cmos cb bit 3 w 1  optimal 0 (New SMBus Device) failsafe 0 (New SMBus Device)
+  rel 1650  token 165c  flags 81  * Show SMBus Device Control  choices: Disabled | Enabled  cmos cb bit 4 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 165e  token 165e  flags 81  * CPU Fan Control  choices: Auto Control | PWM Control  cmos cb bit 6 w 1  optimal 0 (Auto Control) failsafe 0 (Auto Control)
+  rel 166c  token 165f  flags 11  * DVP or VCP Pad  choices: VCP | DVP  cmos cb bit 7 w 1  optimal 0 (VCP) failsafe 0 (VCP)
+  rel 167b  token 1661  flags 81  ACPI Aware O/S  cmos cc bit 1 w 1  optimal 1 failsafe 1
+  rel 1695  token 1663  flags 91  AMI OEMB table  choices: Disabled | Enabled  cmos cc bit 3 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 16a6  token 1664  flags 91  Headless mode  choices: Disabled | Enabled  cmos cc bit 4 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 16b7  token 1665  flags 92  Repost Video on S3 Resume  choices: No | Yes  cmos cc bit 5 w 1  optimal 0 (No) failsafe 0 (No)
+  rel 16c8  token 1666  flags 01  Power Management  choices: Disabled | Enabled  cmos cc bit 6 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 16d4  token 1667  flags 11  Suspend Power Saving Type  choices: C3 | S1  cmos cc bit 7 w 1  optimal 0 (C3) failsafe 0 (C3)
+  rel 16e3  token 1668  flags 11  System Thermal  choices: Disabled | Enabled  cmos cd bit 0 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 16f2  token 1669  flags 11  Display Activity  choices: Ignore | Monitor  cmos cd bit 1 w 1  optimal 0 (Ignore) failsafe 0 (Ignore)
+  rel 1701  token 166a  flags 11  Monitor IRQ3  choices: Ignore | Monitor  cmos cd bit 2 w 1  optimal 1 (Monitor) failsafe 0 (Ignore)
+  rel 1710  token 166b  flags 11  Monitor IRQ4  choices: Ignore | Monitor  cmos cd bit 3 w 1  optimal 0 (Ignore) failsafe 0 (Ignore)
+  rel 171f  token 166c  flags 11  Monitor IRQ5  choices: Ignore | Monitor  cmos cd bit 4 w 1  optimal 0 (Ignore) failsafe 0 (Ignore)
+  rel 172e  token 166d  flags 11  Monitor IRQ7  choices: Ignore | Monitor  cmos cd bit 5 w 1  optimal 1 (Monitor) failsafe 0 (Ignore)
+  rel 173d  token 166e  flags 11  Monitor IRQ9  choices: Ignore | Monitor  cmos cd bit 6 w 1  optimal 0 (Ignore) failsafe 0 (Ignore)
+  rel 174c  token 166f  flags 11  Monitor IRQ10  choices: Ignore | Monitor  cmos cd bit 7 w 1  optimal 0 (Ignore) failsafe 0 (Ignore)
+  rel 175b  token 1670  flags 11  Monitor IRQ11  choices: Ignore | Monitor  cmos ce bit 0 w 1  optimal 0 (Ignore) failsafe 0 (Ignore)
+  rel 176a  token 1671  flags 11  Monitor IRQ13  choices: Ignore | Monitor  cmos ce bit 1 w 1  optimal 0 (Ignore) failsafe 0 (Ignore)
+  rel 1779  token 1672  flags 11  Monitor IRQ14  choices: Ignore | Monitor  cmos ce bit 2 w 1  optimal 1 (Monitor) failsafe 0 (Ignore)
+  rel 1788  token 1673  flags 11  Monitor IRQ15  choices: Ignore | Monitor  cmos ce bit 3 w 1  optimal 0 (Ignore) failsafe 0 (Ignore)
+  rel 17e0  token 167b  flags 81  MPS Revision  choices: 1.1 | 1.4  cmos cf bit 3 w 1  optimal 1 (1.4) failsafe 0 (1.1)
+  rel 17ee  token 167c  flags 82  Active State Power Management  choices: Disabled | Enabled  cmos cf bit 4 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)
+  rel 1821  token 1683  flags 91  OnChip UHCI2 Device  choices: Enabled | Disabled  cmos d0 bit 3 w 1  optimal 0 (Enabled) failsafe 0 (Enabled)
+  rel 1832  token 1684  flags 91  OnChip UHCI3 Device  choices: Enabled | Disabled  cmos d0 bit 4 w 1  optimal 0 (Enabled) failsafe 0 (Enabled)
+  rel 1843  token 1685  flags 91  OnChip UHCI4 Device  choices: Enabled | Disabled  cmos d0 bit 5 w 1  optimal 0 (Enabled) failsafe 0 (Enabled)
+  rel 1854  token 1686  flags 91  OnChip EHCI Device  choices: Enabled | Disabled  cmos d0 bit 6 w 1  optimal 0 (Enabled) failsafe 0 (Enabled)
+  rel 1865  token 1687  flags 91  USBD Interface Selection  choices: Register Out | Original  cmos d0 bit 7 w 1  optimal 1 (Original) failsafe 1 (Original)
+  rel 1876  token 1688  flags 81  USB Device Mode Enable  choices: Enabled | Disabled  cmos d1 bit 0 w 1  optimal 1 (Disabled) failsafe 1 (Disabled)
+  rel 1884  token 1689  flags 91  USB Endpoint0 Ctrl Clk  choices: Disabled | Enabled  cmos d1 bit 1 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 1895  token 168d  flags 91  USB 2.0 Controller Mode  choices: FullSpeed | HiSpeed  cmos d1 bit 5 w 1  optimal 1 (HiSpeed) failsafe 0 (FullSpeed)
+  rel 18a6  token 168e  flags 91  BIOS EHCI Hand-Off  choices: Disabled | Enabled  cmos d1 bit 6 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 18b7  token 168f  flags 91  Legacy USB1.1 HC Support  choices: Disabled | Enabled  cmos d1 bit 7 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 18c8  token 1691  flags 81  VIA Processor Power Management.  choices: Disabled | Enabled  cmos d2 bit 1 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 18ee  token 1695  flags 01  VT6130 LAN Control  choices: Disabled | Enabled  cmos d2 bit 5 w 1  optimal 1 (Enabled) failsafe 1 (Enabled)
+  rel 18fa  token 1696  flags 11  LAN Option ROM  choices: Disabled | Enabled  cmos d2 bit 6 w 1  optimal 0 (Disabled) failsafe 0 (Disabled)

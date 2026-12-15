@@ -1,0 +1,36 @@
+SLAB expanded: 407040 bytes  header: 780  components: 34  present: 23  absent: 11
+
+0  RUN_CSEG         class=0  target=0f0000 size= 65536  file=00030c sha256=3915caedc80bfc32
+1  POST_CSEG        class=1  target=040000 size= 55322  file=01030c sha256=b24d35199858904d
+2  DIM_CSEG         class=1  target=013e30 size= 42402  file=01db26 sha256=4dde12bec87ebf6d
+3  I13R_CSEG        class=2  target=0e0010 size= 14362  file=0280c8 sha256=fa382c7873685e33
+4  I13P_CSEG        class=1  target=025ea0 size= 17922  file=02b8e2 sha256=0a0506b2937e81dc
+5  FDR_CSEG         class=2  target=0e3840 size=     6  file=02fee4 sha256=351c351824993523
+6  SETSVR_CSEG      class=1  target=04d820 size= 28712  file=02feea sha256=a2890a139bb61287
+7  I19R_CSEG2       class=2  target=0e4570 size=  1861  file=036f12 sha256=e841e48cfb70d4fe
+8  INT10_CSEG       class=2  target=0e3830 size=    13  file=037657 sha256=2444e9f36ab9868d
+9  AFDR_CSEG        class=2  target=0e3850 size=  3354  file=037664 sha256=2de1f5eb63f50ee6
+10 INTERFACE_CSEG   class=2  target=013520 size=  2308  absent (no file bytes)
+11 PMM_CSEG         class=1  target=02a4b0 size=  1649  file=03837e sha256=3f444e5d656a3cd6
+12 SMI_BSPCSEG      class=2  target=0ad620 size= 59690  file=0389ef sha256=e1abd6477d20356d
+13 SMBIOS_CSEG      class=1  target=02d600 size=  3981  file=047319 sha256=d4d984be752aa733
+14 SMI_BSPENTRYSEG  class=0  target=0a0000 size=   176  file=0482a6 sha256=bddf6d482630ecef
+15 E000_CSEG        class=0  target=0e0000 size=     5  file=048356 sha256=31e8305ecc0b1b6d
+16 POST3_CSEG       class=1  target=02cb60 size=  2706  file=04835b sha256=93f79313ceefe70b
+17 ACPITBL_SEG      class=1  target=054850 size= 43958  file=048ded sha256=50636e43f67be997
+18 SMBUS_CSEG       class=1  target=02e590 size=  2499  file=0539a3 sha256=144b23456324ab38
+19 BDA_DSEG         class=16 target=000400 size=   272  absent (no file bytes)
+20 BBLK_DSEG        class=18 target=000510 size=    32  absent (no file bytes)
+21 DIM_DSEG         class=17 target=01e3e0 size= 31419  file=054366 sha256=2068f959cdfa047e
+22 IVT_DSEG         class=16 target=000000 size=  1024  absent (no file bytes)
+23 PMM_DSEG         class=17 target=02ab30 size=  4127  file=05be21 sha256=fa0531c460963e0f
+24 POST_DSEG        class=17 target=02bb50 size=  4104  file=05ce40 sha256=ef3d9eacb868dc72
+25 TEMP_DSEG        class=16 target=030000 size= 65536  absent (no file bytes)
+26 USEG             class=18 target=004530 size= 61424  absent (no file bytes)
+27 SMI_BSPDSEG      class=18 target=0a8000 size= 22048  file=05de48 sha256=adcd41b00b4c7fe8
+28 SMI_STRUCSEG     class=18 target=0bbf50 size=   408  file=063468 sha256=9dfde6f140b7e4e5
+29 SMI_BSPDUMPSEG   class=16 target=0a7d00 size=   768  absent (no file bytes)
+30 USB_DATA         class=16 target=0e8000 size= 32768  absent (no file bytes)
+31 STACK_SEG        class=34 target=000530 size= 16384  absent (no file bytes)
+32 SMI_BSPSTACKSEG  class=32 target=0a7500 size=  2048  absent (no file bytes)
+33 SHADOWREGIONS    class=3  target=0c0000 size=131072  absent (no file bytes)

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+ami8-out/
+*.bin
+!examples/*.md
