@@ -178,3 +178,31 @@ Security research on his own hardware.
 ## License
 
 MIT. See [LICENSE](LICENSE).
+## Doom in the VX900-I dump
+
+The same board later became a firmware payload lab. The original
+id Software `linuxdoom-1.10` engine was ported to bare metal
+(protected-mode entry, VGA mode 13h programmed through registers,
+PS/2 keyboard, stub libc, XZ loader) with a generated WAD: own map,
+monsters and graphics, no id Software assets.
+
+The payload was inserted into a modified copy of the dump as a new
+PCI AddOn ROM module and verified structurally with `ami8`:
+
+```
+12  008000   20   PCI AddOn ROM   00   140983   143348
+```
+
+- Loader: 9,216 bytes
+- Doom engine, XZ-compressed: 111,212 bytes
+- Generated WAD, compressed: 22,900 bytes
+- Payload total: 143,348 bytes
+- As an LH5 module inside the 1 MiB BIOS image: 140,983 bytes
+
+It is playable in QEMU (walk, turn, shoot, take damage, die,
+restart). Honest limits: the board is still dead, nothing was
+flashed, the module carries a fake lab VID/DID, and QEMU execution
+uses an `fw_cfg` transport because SeaBIOS will not execute an
+Option ROM that large. Doom in firmware already existed in
+coreboot/UEFI; this came from a proprietary 2012 AMIBIOS8 dump
+opened with a tool that did not exist before this project.
